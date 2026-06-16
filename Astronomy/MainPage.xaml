@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Astronomy.MainPage">
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#0B1026" Offset="0.0"/>
+            <GradientStop Color="#1C2A48" Offset="1.0"/>
+        </LinearGradientBrush>
+    </ContentPage.Background>
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Image
+            Source="astronomy.png"
+            HeightRequest="180"
+            HorizontalOptions="Center"/>
+
+            <Label
+            Text="Астрономический справочник"
+            FontSize="32"
+            FontAttributes="Bold"
+            HorizontalOptions="Center"/>
+
+            <Label
+            Text="Изучайте планеты, Солнце, Луну и другие небесные тела"
+            FontSize="18"
+            HorizontalTextAlignment="Center"/>
+
+            <Frame
+            CornerRadius="15"
+            Padding="15"
+            Margin="0,20,0,0">
+
+                <VerticalStackLayout>
+
+                    <Label
+                    Text="Возможности приложения:"
+                    FontAttributes="Bold"
+                    FontSize="20"/>
+
+                    <Label Text="• Информация о планетах"/>
+                    <Label Text="• Фазы Луны"/>
+                    <Label Text="• Время восхода Солнца"/>
+                    <Label Text="• Интересные факты о космосе"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
